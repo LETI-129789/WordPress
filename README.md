@@ -10,5 +10,5 @@ Projeto desenvolvido no âmbito da Ficha Laboratorial nº 6 de Engenharia de Sof
 - **URL do site (WordPress):** http://localhost (porta 80)
 - **Painel de administração:** http://localhost/wp-admin/
 - **PhpMyAdmin:** http://localhost:8081/
-- **Utilizador wp-admin:** admin
-- **Password wp-admin:** <A_TUA_PASSWORD>
+- **Utilizador wp-admin:** 129789
+- **Password wp-admin:** Leti129789_@Samouco
